@@ -12,9 +12,6 @@ capabilities:
     - my-commit-and-push
     - my-create-pr
     - my-summarize-changes
-    - pr-get-ready
-    - pr-check-ci
-    - pr-check-comments
     - my-aggressive-clean-up
     - my-port-code
     - code-review
